@@ -16,7 +16,30 @@ class MainApp extends StatelessWidget {
           centerTitle: true,
           backgroundColor: Colors.purple,
         ),
-        body: Center(child: Text('Bienvenue dans cet atelier!')),
+        body: Container(
+          alignment: Alignment.topCenter,
+          child: Column(
+            children: [
+              SizedBox(height: 20),
+              Text(
+                'Bienvenue dans cet atelier!',
+                style: TextStyle(
+                  fontSize: 24,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.tealAccent,
+                ),
+              ),
+              SizedBox(height: 20),
+              Image.network('https://picsum.photos/200', width: 200),
+              SizedBox(height: 20),
+              Text(
+                "La beauté naturelle du Canada.",
+                textAlign: TextAlign.center,
+                style: TextStyle(fontSize: 16, color: Colors.black87),
+              ),
+            ],
+          ),
+        ),
       ),
     );
   }
